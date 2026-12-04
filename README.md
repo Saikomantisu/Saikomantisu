@@ -9,6 +9,7 @@ I run **NexGen Devs**, where I help businesses strengthen their online presence 
 Outside of business, I’m into ethical hacking, competitive gaming, music, and exploring random tech rabbit holes until 2 AM.
 
 ## Currently working on
- 
+
+- [Eris UI](https://erisui.dev), a free library of accessible components for Astro
 - [Sedna CMS](https://github.com/Saikomantisu/sednacms), an open-source CMS for Astro
 - [Omarchy Command Bar](https://github.com/Saikomantisu/omarchy-commandbar), a Spotlight-style command bar for Omarchy
