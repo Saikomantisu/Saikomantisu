@@ -12,4 +12,5 @@ Outside of business, I’m into ethical hacking, competitive gaming, music, and 
 
 - [Eris UI](https://erisui.dev), a free library of accessible components for Astro
 - [Sedna CMS](https://github.com/Saikomantisu/sednacms), an open-source CMS for Astro
+- [Inspirary](https://inspirary.xyz), a curated collection of UI inspiration and components for your next project
 - [Omarchy Command Bar](https://github.com/Saikomantisu/omarchy-commandbar), a Spotlight-style command bar for Omarchy
